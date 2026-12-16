@@ -1,0 +1,33 @@
+{
+  "name": "canvas-lms-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A local, read-only MCP server for Canvas LMS courses, assignments, discussions and files",
+  "type": "module",
+  "bin": {
+    "canvas-lms-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "demo": "npm run build --silent && node demo/index.mjs",
+    "dev": "tsx src/index.ts",
+    "doctor": "tsx src/doctor.ts",
+    "start": "node dist/index.js",
+    "test": "npm run build && tsc -p tsconfig.tests.json && node --test .test-dist/tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0",
+    "dotenv": "^17.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.0.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.9.0"
+  }
+}

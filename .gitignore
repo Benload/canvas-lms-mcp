@@ -1,0 +1,14 @@
+# Local credentials and course materials
+.env
+.env.*
+.npmrc
+canvas-downloads/
+
+# Build and test output
+node_modules/
+dist/
+.test-dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
